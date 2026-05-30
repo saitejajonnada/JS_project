@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Counter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="counter-wrap">
+    <div id="count-display">0</div>
+
+    <div class="btn-row">
+      <button onclick="decrement()">− Decrement</button>
+      <button onclick="increment()">+ Increment</button>
+    </div>
+
+    <button id="clear-btn" onclick="clearCount()">↺ Clear</button>
+
+    <p id="error-msg">⚠ Count cannot go below 0</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
